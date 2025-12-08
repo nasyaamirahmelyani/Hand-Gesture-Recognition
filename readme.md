@@ -1,5 +1,5 @@
 1. Persyaratan Sistem:
-Sebelum menjalankan proyek, pastikan sistem kamu memenuhi syarat berikut:
+Sebelum menjalankan proyek, pastikan sistem memenuhi syarat berikut:
 
 Python 3.9 – 3.12
 (⚠️ Python 3.13 belum didukung mediapipe)
